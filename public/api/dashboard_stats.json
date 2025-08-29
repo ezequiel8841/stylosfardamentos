@@ -1,0 +1,143 @@
+{
+  "valor_total_estoque": {
+    "valor": 1847350.00,
+    "variacao_percentual": 8.5,
+    "variacao_tipo": "positiva",
+    "periodo_comparacao": "mês anterior"
+  },
+  "fardamentos_em_estoque": {
+    "quantidade": 1850,
+    "variacao_percentual": 5.2,
+    "variacao_tipo": "positiva",
+    "periodo_comparacao": "mês anterior"
+  },
+  "ordens_producao_ativas": {
+    "quantidade": 15,
+    "variacao_percentual": -2.1,
+    "variacao_tipo": "negativa",
+    "periodo_comparacao": "mês anterior"
+  },
+  "tecidos_abaixo_minimo": {
+    "quantidade": 5,
+    "variacao_absoluta": 1,
+    "variacao_tipo": "negativa",
+    "periodo_comparacao": "mês anterior"
+  },
+  "movimentacoes_mes": {
+    "recebimentos": 30,
+    "despesas": 8,
+    "perdas": 2,
+    "producao": 20,
+    "transferencias": 10
+  },
+  "valor_movimentacoes_mes": {
+    "recebimentos": 85430.50,
+    "despesas": -5750.25,
+    "perdas": -2420.80,
+    "producao": 69650.00,
+    "transferencias": 0
+  },
+  "produtos_baixo_estoque": [
+    {
+      "id": 1,
+      "nome": "Malha PV Azul Royal",
+      "sku": "MP-MALHA-PV-AZUL",
+      "estoque_atual": 45,
+      "estoque_minimo": 100,
+      "unidade": "m",
+      "status": "baixo"
+    },
+    {
+      "id": 2,
+      "nome": "Brim Pesado Preto",
+      "sku": "MP-BRIM-PT-PESADO",
+      "estoque_atual": 12,
+      "estoque_minimo": 50,
+      "unidade": "kg",
+      "status": "baixo"
+    },
+    {
+      "id": 3,
+      "nome": "Linha de Costura Branca",
+      "sku": "INS-LINHA-BRANCA",
+      "estoque_atual": 8,
+      "estoque_minimo": 25,
+      "unidade": "un",
+      "status": "baixo"
+    },
+    {
+      "id": 4,
+      "nome": "Botão Social 2 Furos",
+      "sku": "INS-BOTAO-2F",
+      "estoque_atual": 3,
+      "estoque_minimo": 15,
+      "unidade": "pct",
+      "status": "critico"
+    }
+  ],
+  "movimentacoes_recentes": [
+    {
+      "id": 1,
+      "tipo": "RECEBIMENTO",
+      "produto": "Malha PV Azul Royal",
+      "quantidade": 500,
+      "unidade": "m",
+      "tempo": "2h atrás",
+      "usuario": "Ana Costa"
+    },
+    {
+      "id": 2,
+      "tipo": "PRODUÇÃO",
+      "produto": "Camisa Polo Masculina G - Azul",
+      "quantidade": 100,
+      "unidade": "un",
+      "tempo": "3h atrás",
+      "usuario": "Carlos Oliveira"
+    },
+    {
+      "id": 3,
+      "tipo": "DESPESA",
+      "produto": "Linha de Costura Branca",
+      "quantidade": 5,
+      "unidade": "un",
+      "tempo": "4h atrás",
+      "usuario": "Maria Santos"
+    },
+    {
+      "id": 4,
+      "tipo": "TRANSFERÊNCIA",
+      "produto": "Brim Pesado Preto",
+      "quantidade": 200,
+      "unidade": "kg",
+      "tempo": "5h atrás",
+      "usuario": "João Silva"
+    }
+  ],
+  "performance_producao": {
+    "eficiencia_media": 94.5,
+    "tempo_medio_ciclo": 3.8,
+    "taxa_defeitos": 1.2,
+    "utilizacao_capacidade": 85.3
+  },
+  "alertas_sistema": [
+    {
+      "tipo": "estoque_baixo",
+      "prioridade": "alta",
+      "mensagem": "4 tecidos/insumos com estoque crítico",
+      "data": "2024-08-29T12:00:00Z"
+    },
+    {
+      "tipo": "validade_proxima",
+      "prioridade": "media",
+      "mensagem": "2 lotes de aviamentos com validade em 30 dias",
+      "data": "2024-08-29T10:30:00Z"
+    },
+    {
+      "tipo": "ordem_producao",
+      "prioridade": "baixa",
+      "mensagem": "OP-2024-001 com atraso de 2 dias",
+      "data": "2024-08-29T08:15:00Z"
+    }
+  ]
+}
+

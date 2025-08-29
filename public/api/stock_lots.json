@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "product_id": 1,
+    "codigo_lote": "L001-2024-001",
+    "validade": "2025-12-31",
+    "data_fabricacao": "2024-01-15",
+    "fornecedor": "Fornecedor ABC Ltda",
+    "created_at": "2024-01-15T00:00:00Z"
+  },
+  {
+    "id": 2,
+    "product_id": 2,
+    "codigo_lote": "L002-2024-001",
+    "validade": null,
+    "data_fabricacao": "2024-01-10",
+    "fornecedor": "Siderúrgica XYZ S.A.",
+    "created_at": "2024-01-10T00:00:00Z"
+  },
+  {
+    "id": 3,
+    "product_id": 3,
+    "codigo_lote": "L003-2024-001",
+    "validade": "2025-06-30",
+    "data_fabricacao": "2024-01-05",
+    "fornecedor": "Tintas DEF Ltda",
+    "created_at": "2024-01-05T00:00:00Z"
+  },
+  {
+    "id": 4,
+    "product_id": 4,
+    "codigo_lote": "L004-2024-001",
+    "validade": null,
+    "data_fabricacao": "2024-01-08",
+    "fornecedor": "Rolamentos GHI S.A.",
+    "created_at": "2024-01-08T00:00:00Z"
+  },
+  {
+    "id": 5,
+    "product_id": 5,
+    "codigo_lote": "L005-2024-001",
+    "validade": null,
+    "data_fabricacao": "2024-01-12",
+    "fornecedor": "Cabos JKL Ltda",
+    "created_at": "2024-01-12T00:00:00Z"
+  },
+  {
+    "id": 6,
+    "product_id": 6,
+    "codigo_lote": "PA001-2024-001",
+    "validade": null,
+    "data_fabricacao": "2024-01-20",
+    "fornecedor": "Produção Interna",
+    "created_at": "2024-01-20T00:00:00Z"
+  }
+]
+

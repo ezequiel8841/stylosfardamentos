@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "nome": "João Silva",
+    "email": "joao.silva@democorp.com.br",
+    "role": "Admin",
+    "company_id": 1,
+    "ativo": true,
+    "created_at": "2024-01-01T00:00:00Z",
+    "last_login": "2024-01-29T08:30:00Z"
+  },
+  {
+    "id": 2,
+    "nome": "Maria Santos",
+    "email": "maria.santos@democorp.com.br",
+    "role": "Operador",
+    "company_id": 1,
+    "ativo": true,
+    "created_at": "2024-01-05T00:00:00Z",
+    "last_login": "2024-01-29T09:15:00Z"
+  },
+  {
+    "id": 3,
+    "nome": "Carlos Oliveira",
+    "email": "carlos.oliveira@democorp.com.br",
+    "role": "Planejador",
+    "company_id": 1,
+    "ativo": true,
+    "created_at": "2024-01-10T00:00:00Z",
+    "last_login": "2024-01-28T16:45:00Z"
+  },
+  {
+    "id": 4,
+    "nome": "Ana Costa",
+    "email": "ana.costa@democorp.com.br",
+    "role": "Fiscal",
+    "company_id": 1,
+    "ativo": true,
+    "created_at": "2024-01-12T00:00:00Z",
+    "last_login": "2024-01-29T07:20:00Z"
+  }
+]
+

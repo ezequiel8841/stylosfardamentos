@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nome": "Demo Corp Ltda",
+    "cnpj": "12.345.678/0001-90",
+    "endereco": "Rua das Indústrias, 123 - São Paulo, SP",
+    "telefone": "(11) 3456-7890",
+    "email": "contato@democorp.com.br",
+    "ativo": true,
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  {
+    "id": 2,
+    "nome": "Indústria ABC S.A.",
+    "cnpj": "98.765.432/0001-10",
+    "endereco": "Av. Industrial, 456 - Rio de Janeiro, RJ",
+    "telefone": "(21) 2345-6789",
+    "email": "contato@industriaabc.com.br",
+    "ativo": true,
+    "created_at": "2024-01-15T00:00:00Z"
+  }
+]
+

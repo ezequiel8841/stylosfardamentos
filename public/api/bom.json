@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "product_finished_id": 5,
+    "product_finished_name": "Camisa Polo Masculina G - Azul",
+    "product_finished_sku": "PA-POLO-MASC-G-AZUL",
+    "rendimento_percent": 95.0,
+    "perda_esperada_percent": 5.0,
+    "ativo": true,
+    "created_at": "2024-08-29T00:00:00Z",
+    "items": [
+      {
+        "id": 1,
+        "bom_id": 1,
+        "product_mp_id": 1,
+        "product_mp_name": "Malha PV Azul Royal",
+        "product_mp_sku": "MP-MALHA-PV-AZUL",
+        "qty_por_lote": 1.5,
+        "unidade": "m",
+        "custo_unitario": 12.50,
+        "custo_total": 18.75
+      },
+      {
+        "id": 2,
+        "bom_id": 1,
+        "product_mp_id": 3,
+        "product_mp_name": "Linha de Costura Branca",
+        "product_mp_sku": "INS-LINHA-BRANCA",
+        "qty_por_lote": 0.05,
+        "unidade": "un",
+        "custo_unitario": 5.00,
+        "custo_total": 0.25
+      },
+      {
+        "id": 3,
+        "bom_id": 1,
+        "product_mp_id": 4,
+        "product_mp_name": "Botão Social 2 Furos",
+        "product_mp_sku": "INS-BOTAO-2F",
+        "qty_por_lote": 3,
+        "unidade": "un",
+        "custo_unitario": 15.75,
+        "custo_total": 47.25
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "product_finished_id": 6,
+    "product_finished_name": "Calça Jeans Masculina M - Preta",
+    "product_finished_sku": "PA-CALCA-JEANS-M-PRETA",
+    "rendimento_percent": 90.0,
+    "perda_esperada_percent": 10.0,
+    "ativo": true,
+    "created_at": "2024-08-29T00:00:00Z",
+    "items": [
+      {
+        "id": 4,
+        "bom_id": 2,
+        "product_mp_id": 2,
+        "product_mp_name": "Brim Pesado Preto",
+        "product_mp_sku": "MP-BRIM-PT-PESADO",
+        "qty_por_lote": 1.2,
+        "unidade": "kg",
+        "custo_unitario": 35.00,
+        "custo_total": 42.00
+      },
+      {
+        "id": 5,
+        "bom_id": 2,
+        "product_mp_id": 3,
+        "product_mp_name": "Linha de Costura Branca",
+        "product_mp_sku": "INS-LINHA-BRANCA",
+        "qty_por_lote": 0.08,
+        "unidade": "un",
+        "custo_unitario": 5.00,
+        "custo_total": 0.40
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "product_finished_id": 7,
+    "product_finished_name": "Jaleco Feminino P - Branco",
+    "product_finished_sku": "PA-JALECO-FEM-P-BRANCO",
+    "rendimento_percent": 92.0,
+    "perda_esperada_percent": 8.0,
+    "ativo": true,
+    "created_at": "2024-08-29T00:00:00Z",
+    "items": [
+      {
+        "id": 6,
+        "bom_id": 3,
+        "product_mp_id": 1,
+        "product_mp_name": "Malha PV Azul Royal",
+        "product_mp_sku": "MP-MALHA-PV-AZUL",
+        "qty_por_lote": 2.0,
+        "unidade": "m",
+        "custo_unitario": 12.50,
+        "custo_total": 25.00
+      },
+      {
+        "id": 7,
+        "bom_id": 3,
+        "product_mp_id": 3,
+        "product_mp_name": "Linha de Costura Branca",
+        "product_mp_sku": "INS-LINHA-BRANCA",
+        "qty_por_lote": 0.07,
+        "unidade": "un",
+        "custo_unitario": 5.00,
+        "custo_total": 0.35
+      }
+    ]
+  }
+]
+

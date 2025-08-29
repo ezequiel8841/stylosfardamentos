@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "warehouse_id": 1,
+    "codigo": "RUA-A-PRAT-01",
+    "descricao": "Rua A - Prateleira 01",
+    "tipo": "PRATELEIRA",
+    "capacidade_maxima": 1000,
+    "ativo": true
+  },
+  {
+    "id": 2,
+    "warehouse_id": 1,
+    "codigo": "RUA-A-PRAT-02",
+    "descricao": "Rua A - Prateleira 02",
+    "tipo": "PRATELEIRA",
+    "capacidade_maxima": 1000,
+    "ativo": true
+  },
+  {
+    "id": 3,
+    "warehouse_id": 1,
+    "codigo": "RUA-B-AREA-EXT",
+    "descricao": "Rua B - Área Externa",
+    "tipo": "AREA_EXTERNA",
+    "capacidade_maxima": 5000,
+    "ativo": true
+  },
+  {
+    "id": 4,
+    "warehouse_id": 2,
+    "codigo": "RUA-C-PRAT-01",
+    "descricao": "Rua C - Prateleira 01",
+    "tipo": "PRATELEIRA",
+    "capacidade_maxima": 800,
+    "ativo": true
+  },
+  {
+    "id": 5,
+    "warehouse_id": 3,
+    "codigo": "RUA-PA-PRAT-A",
+    "descricao": "Rua PA - Prateleira A",
+    "tipo": "PRATELEIRA",
+    "capacidade_maxima": 1200,
+    "ativo": true
+  }
+]
+
